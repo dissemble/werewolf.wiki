@@ -57,3 +57,4 @@ Role('bodyguard', good)
 - don't preclude appropriate abstractions for multi-protocol play with development of adapters (slack, irc, web, etc)
 - dockerized
 - super simple to use out of the box
+- don't preclude plugging in AI players
