@@ -19,7 +19,7 @@ Loop through day/dusk/dawn/night:
   - voting
 - dusk
   - possible disallow some game actions (like voting) during this phase
-  - votes tallied, lynch happen
+  - votes tallied, lynch happens (or not).  if no vote from a player, than no vote from a player  
   - do player messaging (foo killed, prompt wolf/seer for actions)
 - night
   - night is scheduled to end at some time x+y (can be sped up if ALL players lock actions)
