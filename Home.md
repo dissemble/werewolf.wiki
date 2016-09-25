@@ -55,3 +55,5 @@ Role('bodyguard', good)
 
 # Notes
 - don't preclude appropriate abstractions for multi-protocol play with development of adapters (slack, irc, web, etc)
+- dockerized
+- super simple to use out of the box
