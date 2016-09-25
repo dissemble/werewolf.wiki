@@ -30,7 +30,7 @@ Loop through day/dusk/dawn/night:
 
 
 # classes/types
-type Roles
+**type Role**
 - name
 - side
 
@@ -41,12 +41,12 @@ Role('seer', good)
 Role('captain', good)
 Role('bodyguard', good)
 
-type Player
+**type Player**
 - str name (just slack username for now)
 - Role role
 - nextAction?
 
-type Game
+**type Game**
 - set players
 - bool inProgress
 - list availableRoles
