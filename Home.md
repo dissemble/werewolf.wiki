@@ -58,3 +58,4 @@ Role('bodyguard', good)
 - dockerized
 - super simple to use out of the box
 - don't preclude plugging in AI players
+- https://github.com/dblock/slack-ruby-bot
