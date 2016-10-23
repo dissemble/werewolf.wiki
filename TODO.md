@@ -1,5 +1,5 @@
 Observer:  super simple role
 
-Wolf voting:  could be separate room and mechanic.  or, could be first wolf vote (or last)
+Improve wolf voting with dedicated wolf room (and maybe voting mechanic0
 
-Seer seeing communication
+Move all notifications in `game` to dedicated 'notify' methods for clearer mocking
