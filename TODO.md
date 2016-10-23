@@ -1,4 +1,4 @@
-Observer:  super simple role
+Beholder:  super simple role
 
 Give seer random N0 view
 
