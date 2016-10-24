@@ -1,4 +1,6 @@
-Beholder:  super simple role
+Change game time limits
+
+Options framework to support changing time limits, available roles, etc
 
 Give seer random N0 view
 
