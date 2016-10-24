@@ -4,6 +4,8 @@ error messages on night voting
 
 Acknowledge night actions and explain delay.
 
+don't show win message multiple times
+
 Support multiple rooms (to support real use and testing)
 
 Lynch early if all votes are in... AND do the right thing around time limit
