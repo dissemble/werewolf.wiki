@@ -1,3 +1,7 @@
+reveal role on death
+
+error messages on night voting
+
 Acknowledge night actions and explain delay.
 
 Support multiple rooms (to support real use and testing)
