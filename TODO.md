@@ -2,6 +2,8 @@ Message about time limit
 
 Message when time limit is approaching
 
+Acknowledge night actions and explain delay.
+
 Lynch early if all votes are in... AND do the right thing around time limit
 
 Change game time limits to better default
