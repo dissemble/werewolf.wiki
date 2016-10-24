@@ -1,5 +1,7 @@
 Acknowledge night actions and explain delay.
 
+Support multiple rooms (to support real use and testing)
+
 Lynch early if all votes are in... AND do the right thing around time limit
 
 Options framework to support changing time limits, available roles, etc
