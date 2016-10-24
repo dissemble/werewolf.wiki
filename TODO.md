@@ -1,5 +1,3 @@
-reveal role on death
-
 error messages on night voting
 
 Acknowledge night actions and explain delay.
