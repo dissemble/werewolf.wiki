@@ -1,5 +1,3 @@
-Acknowledge night actions and explain delay.
-
 don't show win message multiple times
 
 Support multiple rooms (to support real use and testing)
