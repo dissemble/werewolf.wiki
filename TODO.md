@@ -2,7 +2,7 @@ Short-circuit nighttime if all night actions are done (like lynching)
 
 Other Roles:  (Bodyguard, Captain, Detective, Drunk, Golem, Loudmouth, Martyr, Mentalist, Sasquatch, Town Crier, Tracker, Witness) per https://www.boardgamegeek.com/wiki/page/BGG_Werewolf_PBF_Role_List#toc14
 
-claim system
+claim system - `wolfbot claims and `wolfbot claim @seth seer` or `wolfbot claim @seth i am the walrus`
 
 Support multiple rooms (to support real use and testing)
 
