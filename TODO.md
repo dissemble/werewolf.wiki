@@ -1,8 +1,4 @@
-thread bug
-
 print role info
-
-wolfbot leave
 
 apparent role vs real role [cultist/wolf should end game]
 
