@@ -1,6 +1,3 @@
-print role info
-
-apparent role vs real role [cultist/wolf should end game]
 
 wolfbot vs !
 
