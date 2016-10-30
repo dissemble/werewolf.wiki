@@ -1,7 +1,5 @@
 Dockerize
 
-It says night if someone votes when there’s no game running
-
 Other Roles:  (Bodyguard, Captain, Detective, Drunk, Golem, Loudmouth, Martyr, Mentalist, Sasquatch, Town Crier, Tracker, Witness) per https://www.boardgamegeek.com/wiki/page/BGG_Werewolf_PBF_Role_List#toc14
 
 Support multiple rooms (to support real use and testing)
