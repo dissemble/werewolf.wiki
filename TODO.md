@@ -1,10 +1,4 @@
-Put on server
-
 Dockerize
-
-Game doesn't end if wolf dies and cultist is left
-
-Body guard
 
 It says night if someone votes when there’s no game running
 
