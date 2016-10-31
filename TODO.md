@@ -1,5 +1,7 @@
 reconfirm participation right as game starts, drop anyone who doesn't respond
 
+visually delineate dawn/dusk more obviously
+
 show remaining to vote
 
 help needs 'guard' info
