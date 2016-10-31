@@ -1,3 +1,7 @@
+remaining to vote
+
+help needs 'guard' info
+
 Support multiple rooms (to support real use and testing)
 
 Options framework.  `options` to see all options, current values, and defaults. `option optionname value` to set new value.  `option ALL default`.
