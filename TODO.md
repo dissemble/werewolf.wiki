@@ -1,4 +1,6 @@
-remaining to vote
+reconfirm participation right as game starts
+
+show remaining to vote
 
 help needs 'guard' info
 
