@@ -6,6 +6,8 @@ help needs 'guard' info
 
 Support multiple rooms (to support real use and testing)
 
+Notify players who can act at night that it's time for them to do so
+
 Options framework.  `options` to see all options, current values, and defaults. `option optionname value` to set new value.  `option ALL default`.
 
 Other Roles:  (Captain, Detective, Drunk, Golem, Loudmouth, Martyr, Mentalist, Sasquatch, Town Crier, Tracker, Witness) per https://www.boardgamegeek.com/wiki/page/BGG_Werewolf_PBF_Role_List#toc14
