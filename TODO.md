@@ -1,4 +1,4 @@
-reconfirm participation right as game starts
+reconfirm participation right as game starts, drop anyone who doesn't respond
 
 show remaining to vote
 
