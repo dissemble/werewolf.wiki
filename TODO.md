@@ -6,7 +6,7 @@ help needs 'guard' info
 
 Support multiple rooms (to support real use and testing)
 
-Notify players who can act at night that it's time for them to do so
+Notify players who can act at night that it's time for them to do so via DM
 
 Options framework.  `options` to see all options, current values, and defaults. `option optionname value` to set new value.  `option ALL default`.
 
