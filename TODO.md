@@ -1,12 +1,12 @@
 reconfirm participation right as game starts, drop anyone who doesn't respond
 
-visually delineate dawn/dusk more obviously
-
 show remaining to vote
 
 Support multiple rooms (to support real use and testing)
 
 Notify players who can act at night that it's time for them to do so via DM
+
+Communicate errors back to players
 
 Options framework.  `options` to see all options, current values, and defaults. `option optionname value` to set new value.  `option ALL default`.
 
