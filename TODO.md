@@ -6,7 +6,9 @@ Support multiple rooms (to support real use and testing)
 
 Notify players who can act at night that it's time for them to do so via DM
 
-Communicate errors back to players
+Seer N0 view should be random view of GOOD players
+
+tally shouldn't work at night
 
 Options framework.  `options` to see all options, current values, and defaults. `option optionname value` to set new value.  `option ALL default`.
 
