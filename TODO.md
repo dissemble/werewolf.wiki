@@ -6,7 +6,7 @@ Support multiple rooms (to support real use and testing)
 
 Notify players who can act at night that it's time for them to do so via DM
 
-Seer N0 view should be random view of GOOD players
+Seer N0 view should be random view of (apparently) GOOD players
 
 tally shouldn't work at night
 
