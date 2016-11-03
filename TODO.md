@@ -11,6 +11,8 @@ show remaining to vote
 
 'recap' command
 
+win conditions need to be specified
+
 Support multiple rooms (to support real use and testing)
 
 Seer N0 view should be random view of (apparently) GOOD players
@@ -30,3 +32,4 @@ Template notifications:  notify("The wolf is $wolf_player. He looks scary").  Ha
 lynch votes should show names with bots
 
 Add support for slack buttons
+
