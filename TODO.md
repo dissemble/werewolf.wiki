@@ -7,6 +7,10 @@ should show status anytime someone joins
 
 show remaining to vote
 
+'roles' command
+
+'recap' command
+
 Support multiple rooms (to support real use and testing)
 
 Seer N0 view should be random view of (apparently) GOOD players
