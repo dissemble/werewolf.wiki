@@ -1,13 +1,13 @@
 
 Notify players who can act at night that it's time for them to do so via DM
 
+Don't use '@person' for names
+
 reconfirm participation right as game starts, drop anyone who doesn't respond
 
 should show status anytime someone joins
 
 show remaining to vote (in PR, birdonfire)
-
-'roles' command
 
 'recap' command
 
