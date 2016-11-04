@@ -5,7 +5,7 @@ reconfirm participation right as game starts, drop anyone who doesn't respond
 
 should show status anytime someone joins
 
-show remaining to vote
+show remaining to vote (in PR, birdonfire)
 
 'roles' command
 
@@ -14,8 +14,6 @@ show remaining to vote
 win conditions need to be specified
 
 Support multiple rooms (to support real use and testing)
-
-Seer N0 view should be random view of (apparently) GOOD players
 
 tally shouldn't work at night
 
