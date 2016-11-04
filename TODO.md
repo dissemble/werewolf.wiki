@@ -5,8 +5,6 @@ Don't use '@person' for names
 
 reconfirm participation right as game starts, drop anyone who doesn't respond
 
-should show status anytime someone joins
-
 show remaining to vote (in PR, birdonfire)
 
 'recap' command
