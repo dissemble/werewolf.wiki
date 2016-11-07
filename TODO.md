@@ -1,11 +1,13 @@
 
 1) Notify players who can act at night that it's time for them to do so via DM
 
-2) Set game time
+2) Set round duration
 
 3) Options framework.  `options` to see all options, current values, and defaults. `option optionname value` to set new value.  `option ALL default`.
 
 4) show remaining to vote (in PR, birdonfire)
+
+claim should replace claims for dead players with their actual roles
 
 'recap' command
 
