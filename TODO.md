@@ -1,19 +1,20 @@
 
-Notify players who can act at night that it's time for them to do so via DM
+1) Notify players who can act at night that it's time for them to do so via DM
 
-Don't use '@person' for names
+2) Set game time
 
-reconfirm participation right as game starts, drop anyone who doesn't respond
+3) Options framework.  `options` to see all options, current values, and defaults. `option optionname value` to set new value.  `option ALL default`.
 
-show remaining to vote (in PR, birdonfire)
+4) show remaining to vote (in PR, birdonfire)
 
 'recap' command
 
 win conditions need to be specified
 
-Support multiple rooms (to support real use and testing)
+reconfirm participation right as game starts, drop anyone who doesn't respond
 
-Options framework.  `options` to see all options, current values, and defaults. `option optionname value` to set new value.  `option ALL default`.
+
+Support multiple rooms (to support real use and testing)
 
 Other Roles:  (Captain, Detective, Drunk, Golem, Loudmouth, Martyr, Mentalist, Sasquatch, Town Crier, Tracker, Witness) per https://www.boardgamegeek.com/wiki/page/BGG_Werewolf_PBF_Role_List#toc14
 
@@ -26,4 +27,3 @@ Template notifications:  notify("The wolf is $wolf_player. He looks scary").  Ha
 lynch votes should show names with bots
 
 Add support for slack buttons
-
