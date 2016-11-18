@@ -7,6 +7,8 @@
 
 4) show remaining to vote (in PR, birdonfire)
 
+vote nightfall
+
 claim should replace claims for dead players with their actual roles
 
 'recap' command
