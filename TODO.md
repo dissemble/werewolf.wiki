@@ -5,8 +5,6 @@
 
 3) Options framework.  `options` to see all options, current values, and defaults. `option optionname value` to set new value.  `option ALL default`.
 
-4) show remaining to vote (in PR, birdonfire)
-
 vote nightfall
 
 claim should replace claims for dead players with their actual roles
