@@ -16,7 +16,7 @@ reconfirm participation right as game starts, drop anyone who doesn't respond
 
 Support multiple rooms (to support real use and testing)
 
-Other Roles:  (Captain, Detective, Drunk, Latent Seer, Loudmouth, Martyr, Mentalist, Sasquatch, Town Crier, Tracker, Witness) per https://www.boardgamegeek.com/wiki/page/BGG_Werewolf_PBF_Role_List#toc14
+Other Roles:  (Captain, Detective, Latent Seer, Loudmouth, Martyr, Mentalist, Sasquatch, Town Crier, Tracker, Witness) per https://www.boardgamegeek.com/wiki/page/BGG_Werewolf_PBF_Role_List#toc14
 
 Dockerize
 
