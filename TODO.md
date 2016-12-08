@@ -1,7 +1,5 @@
 multiple rolesets per # players
 
-Set round duration
-
 Options framework.  `options` to see all options, current values, and defaults. `option optionname value` to set new value.  `option ALL default`.
 
 vote nightfall
